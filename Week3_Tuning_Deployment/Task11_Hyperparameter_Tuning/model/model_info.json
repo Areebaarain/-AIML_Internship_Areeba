@@ -1,0 +1,44 @@
+{
+    "model_name": "SVM",
+    "best_parameters": {
+        "C": 100,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": 0.01,
+        "kernel": "rbf",
+        "max_iter": -1,
+        "probability": "deprecated",
+        "random_state": null,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+    },
+    "feature_names": [
+        "alcohol",
+        "malic_acid",
+        "ash",
+        "alcalinity_of_ash",
+        "magnesium",
+        "total_phenols",
+        "flavanoids",
+        "nonflavanoid_phenols",
+        "proanthocyanins",
+        "color_intensity",
+        "hue",
+        "od280/od315_of_diluted_wines",
+        "proline"
+    ],
+    "class_names": [
+        "class_0",
+        "class_1",
+        "class_2"
+    ],
+    "nested_cv_f1_score": 0.9864815662344266,
+    "test_accuracy": 0.9722222222222222,
+    "test_macro_f1": 0.9709618874773139,
+    "sklearn_version": "1.9.1"
+}
